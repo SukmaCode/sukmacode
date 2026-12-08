@@ -67,30 +67,30 @@ I am an Informatics student and Junior Full-Stack Web Developer focused on build
 
 ## Featured Projects
 
-### School Management System
+### School Management System - Website
 Comprehensive multi-role educational management platform designed to streamline administrative workflows and communication.
 - **Key Roles**: Admin, Teacher, Student, Parent, and Prospective Student.
 - **Architecture**: Role-based access control, academic record tracking, student admissions, and fee monitoring.
 - **Tech Stack**: `Laravel` &bull; `React` &bull; `Inertia.js` &bull; `MySQL` &bull; `Tailwind CSS`
 
-### Internship Management System
+### Internship Management System - Website
 - **Key Roles**: Admin, Supervisor 1(Dospem), Supervisor 2(Dosen Prodi), Student, Industry.
 - **Architecture**: Role-based access control, internship monitoring, and reporting modules.
 - **Tech Stack**: `Laravel` &bull; `Vue` &bull; `Inertia.js` &bull; `MySQL` &bull; `Tailwind CSS`
 
-### aQuSense
+### aQuSense - App
 IoT-based smart monitoring and inventory management system for commercial gallon water suppliers.
 - **Architecture**: Real-time telemetry via ESP32 microcontrollers and load-cell weight sensors for automated stock deduction and usage tracking.
 - **Features**: Live sensor dashboard, low-stock alerts, and consumption analytics.
 - **Tech Stack**: `IoT / ESP32` &bull; `C++ / Arduino` &bull; `React Native` &bull; `Web Dashboard` &bull; `REST API` &bull; `MySQL`
 
-### DevSpar
+### DevSpar - Game
 Gamification-based coding learning application that makes programming practice more engaging through interactive challenges, a life-based progression system, and 1v1 developer competitions
 - **Architecture**: Competitive matchmaking engine pairing developers to solve timed algorithmic challenges.
 - **Features**: Live code editor, automated test execution, and competitive rating system.
 - **Tech Stack**: `React Native` &bull; `Real-Time WebSockets` &bull; `REST API` &bull; `Interactive Code Runner`
 
-### Reactoria
+### Reactoria - Game
 3D educational game designed to introduce children to chemical compounds through interactive gameplay and gamified learning experiences. Built with Godot Engine, it combines engaging arena-based mechanics, low-poly 3D visuals, and interactive challenges to make learning chemistry more fun, accessible, and enjoyable for young learners.
 - **Architecture**: Godot Scene-Based Architecture
 - **Features**: Chemistry Learning, Gamified Learning, Arena-Based Gameplay
