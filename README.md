@@ -39,12 +39,12 @@ I am an Informatics student and Junior Full-Stack Web Developer focused on build
 
 ### Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,js,python,html,css&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=php,js,ts&theme=dark" alt="Languages" />
 </p>
 
 ### Frameworks & Libraries
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,react,vue,tailwind,vite&theme=dark" alt="Frameworks and Libraries" />
+  <img src="https://skillicons.dev/icons?i=laravel,react,p5js,tailwind,vite&theme=dark" alt="Frameworks and Libraries" />
 </p>
 
 ### Databases & Tools
@@ -82,13 +82,19 @@ Comprehensive multi-role educational management platform designed to streamline 
 IoT-based smart monitoring and inventory management system for commercial gallon water suppliers.
 - **Architecture**: Real-time telemetry via ESP32 microcontrollers and load-cell weight sensors for automated stock deduction and usage tracking.
 - **Features**: Live sensor dashboard, low-stock alerts, and consumption analytics.
-- **Tech Stack**: `IoT / ESP32` &bull; `C++ / Arduino` &bull; `Web Dashboard` &bull; `REST API` &bull; `MySQL`
+- **Tech Stack**: `IoT / ESP32` &bull; `C++ / Arduino` &bull; `React Native` &bull; `Web Dashboard` &bull; `REST API` &bull; `MySQL`
 
 ### DevSpar
-Real-time 1v1 developer competition platform built for interactive programming duels.
+Gamification-based coding learning application that makes programming practice more engaging through interactive challenges, a life-based progression system, and 1v1 developer competitions
 - **Architecture**: Competitive matchmaking engine pairing developers to solve timed algorithmic challenges.
 - **Features**: Live code editor, automated test execution, and competitive rating system.
 - **Tech Stack**: `React Native` &bull; `Real-Time WebSockets` &bull; `REST API` &bull; `Interactive Code Runner`
+
+### Reactoria
+3D educational game designed to introduce children to chemical compounds through interactive gameplay and gamified learning experiences. Built with Godot Engine, it combines engaging arena-based mechanics, low-poly 3D visuals, and interactive challenges to make learning chemistry more fun, accessible, and enjoyable for young learners.
+- **Architecture**: Godot Scene-Based Architecture
+- **Features**: Chemistry Learning, Gamified Learning, Arena-Based Gameplay
+- **Tech Stack**: `Godot Engine 4.7.2` &bull; `GDScript` &bull; `Blender` &bull; `MeshyAI` &bull; `MintGG`
 
 ---
 
