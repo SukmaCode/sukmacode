@@ -73,6 +73,11 @@ Comprehensive multi-role educational management platform designed to streamline 
 - **Architecture**: Role-based access control, academic record tracking, student admissions, and fee monitoring.
 - **Tech Stack**: `Laravel` &bull; `React` &bull; `Inertia.js` &bull; `MySQL` &bull; `Tailwind CSS`
 
+### Internship Management System
+- **Key Roles**: Admin, Supervisor 1(Dospem), Supervisor 2(Dosen Prodi), Student, Industry.
+- **Architecture**: Role-based access control, internship monitoring, and reporting modules.
+- **Tech Stack**: `Laravel` &bull; `Vue` &bull; `Inertia.js` &bull; `MySQL` &bull; `Tailwind CSS`
+
 ### aQuSense
 IoT-based smart monitoring and inventory management system for commercial gallon water suppliers.
 - **Architecture**: Real-time telemetry via ESP32 microcontrollers and load-cell weight sensors for automated stock deduction and usage tracking.
@@ -83,7 +88,7 @@ IoT-based smart monitoring and inventory management system for commercial gallon
 Real-time 1v1 developer competition platform built for interactive programming duels.
 - **Architecture**: Competitive matchmaking engine pairing developers to solve timed algorithmic challenges.
 - **Features**: Live code editor, automated test execution, and competitive rating system.
-- **Tech Stack**: `Full-Stack Web` &bull; `Real-Time WebSockets` &bull; `REST API` &bull; `Interactive Code Runner`
+- **Tech Stack**: `React Native` &bull; `Real-Time WebSockets` &bull; `REST API` &bull; `Interactive Code Runner`
 
 ---
 
